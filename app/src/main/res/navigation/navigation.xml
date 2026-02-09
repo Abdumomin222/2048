@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/menuScreen">
+
+    <fragment
+        android:id="@+id/gameScreen"
+        android:name="uz.gita.a2048.screen.GameScreen"
+        android:label="GameScreen"
+        tools:layout="@layout/game_screen2">
+        <action
+            android:id="@+id/action_gameScreen_to_infoScreen"
+            app:destination="@id/infoScreen" />
+    </fragment>
+    <fragment
+        android:id="@+id/infoScreen"
+        android:name="uz.gita.a2048.screen.InfoScreen"
+        android:label="InfoScreen"
+        tools:layout="@layout/info_screen"/>
+    <fragment
+        android:id="@+id/menuScreen"
+        android:name="uz.gita.a2048.screen.MenuScreen"
+        android:label="MenuScreen"
+        tools:layout="@layout/menu_screen">
+        <action
+            android:id="@+id/action_menuScreen_to_gameScreen"
+            app:destination="@id/gameScreen" />
+        <action
+            android:id="@+id/action_menuScreen_to_infoScreen"
+            app:destination="@id/infoScreen" />
+    </fragment>
+</navigation>
